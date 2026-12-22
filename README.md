@@ -18,3 +18,5 @@ Expansion. 28 May 2026.
 Maintenance. 02 July 2026.
 
 Billing Adjustment. 08 October 2026.
+
+Rucio's Setup. 23 December 2026.
